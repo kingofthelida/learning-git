@@ -1,0 +1,7 @@
+Мои заметки по Git 
+================== 
+ 
+Сегодня изучил: 
+- git remote add 
+- git push 
+- git clone 
